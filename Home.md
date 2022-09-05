@@ -1,4 +1,3 @@
-# Welcome to the CorefluxMQTTcSharpAPI wiki!
 # Coreflux MQTT Managed client 
 
 The MQTT namespace enables MQTT communication within your development.  There is already in place an MQTT Managed client.
